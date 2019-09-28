@@ -8,7 +8,7 @@
 ## API URL adresi 
 API platformu olarak imona.com servisleri kullanılacaksa, API servis URL'lerindeki {domain_name} parametresi için aiağıdaki URL kullanılacaktır;
 https://www.imona.com/platform/rest/service/gamifyit
-Kendi firmanızda bir kurulum yapılmışsa, kurulum adresini aşağıdaki URL adresi yerine kullanabilirsiniz
+Kendi firmanızda bir kurulum yapılmışsa, kurulum adresini aşağıdaki URL adresi yerine koymalısınız
 https://[URL]/platform/rest/service/gamifyit
 
 Servisleri POSTMAN uygulaması üzerinden çalıştırabilirsiniz. Aşağıdaki Postman collection dosyasını Postman uygulamasına import ederseniz birçok servis için arayüzlere ulaşabilirsiniz;  
