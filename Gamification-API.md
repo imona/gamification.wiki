@@ -12,7 +12,7 @@ Kendi firmanızda bir kurulum yapılmışsa, kurulum adresini aşağıdaki URL a
 https://[URL]/platform/rest/service/gamifyit
 
 Servisleri POSTMAN uygulaması üzerinden çalıştırabilirsiniz. Aşağıdaki Postman collection dosyasını Postman uygulamasına import ederseniz birçok servis için arayüzlere ulaşabilirsiniz;  
-https://raw.githubusercontent.com/imonacom/imonagame/master/Gamification%20APIs.postman_collection.json?token=AANAV74HNKBFDOVMSBPXGPS5TAYPG
+https://www.dropbox.com/s/uo4egx3cfrxobxy/Gamification%20APIs.postman_collection.json?dl=1
 
 # APIs
 ## Aksiyon Gönderme API'si
