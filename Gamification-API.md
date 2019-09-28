@@ -19,6 +19,7 @@ https://www.dropbox.com/s/uo4egx3cfrxobxy/Gamification%20APIs.postman_collection
 * **CreateAction veya FeedAction (Secure Api)**, oyuncunun hangi aksiyonu nezaman yaptığı bilgisini ve varsa aksiyonla birlikte gelen ek parametreler/bilgiler içerebilir.  
 * Platformda oyun tanımı ve konfigurasyonu yapıldıktan sonra CreateAction/FeedAction servisini kullanarak oyunu data ile beslemeye başlayabiliriz.  
 * Oyuncuların yapacakları aksiyon tanımlamalarını platformdan yapıyoruz.  
+* Platforma https://imona.com/store/dev adresinden elinizdeki kullanıcı adı ve şifre ile girebilirsiniz  
 * Her aksiyon tanımının bir idsi oluyor, mesela urunSatis aksiyonu. CreateAction/FeedAction Servisinde oyuncu hangi aksiyonu yaptıysa actionId bilgisinde bu değeri göndermeniz gerekiyor.  
 * Bir diğer konu ise aksiyonla birlikte gelecek olan ek parametreler gönderebilirsiniz. Platform tarafında bu parametreleri kullanabiliyoruz şöyle ki : aksiyon üzerinde ek kriterler tanımlayıp farklı puanlar verebiliyoruz. Bunun için platform tarafında bu parametreleri tanımlamak gerekecek. Örn. parametre: Segment, Tipi: String gibi.  
 * Tümparametreleri tanımlamak zorunda değilsiniz, koşullarda, puanlarda kullanacaklarınızı tanımlamanız yeterlidir.  
